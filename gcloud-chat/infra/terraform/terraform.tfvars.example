@@ -1,0 +1,7 @@
+project_id         = "seu-projeto-gcp"
+region             = "us-central1"
+vertex_endpoint_id = "" # preencher após rodar infra/scripts/deploy_model_garden.sh
+
+# Preencher após rodar infra/scripts/build_and_push.sh (na primeira apply, deixe o default)
+# backend_image  = "us-central1-docker.pkg.dev/seu-projeto-gcp/gcloud-chat/backend:latest"
+# frontend_image = "us-central1-docker.pkg.dev/seu-projeto-gcp/gcloud-chat/frontend:latest"
